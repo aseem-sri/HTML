@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aseem Srivastava - Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333333;
+  background-color: #ffffff;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+a {
+  color: #2f5faa;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+header {
+  background-color: #2f5faa;
+  padding: 15px 0;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+nav .logo {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: #ffffff;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  background-color: #f2f2f2;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #222222;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #555555;
+  margin-bottom: 20px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #2f5faa;
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 4px;
+  margin: 5px;
+}
+
+.btn:hover {
+  background-color: #244a85;
+  text-decoration: none;
+}
+
+.btn-outline {
+  display: inline-block;
+  background-color: transparent;
+  color: #2f5faa;
+  border: 1px solid #2f5faa;
+  padding: 10px 20px;
+  border-radius: 4px;
+  margin: 5px;
+}
+
+.btn-outline:hover {
+  background-color: #2f5faa;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+section {
+  padding: 50px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+section h2 {
+  font-size: 26px;
+  margin-bottom: 25px;
+  color: #222222;
+  border-left: 4px solid #2f5faa;
+  padding-left: 10px;
+}
+
+.about-text p {
+  margin-bottom: 15px;
+  color: #444444;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+}
+
+.skills-list li {
+  background-color: #f2f2f2;
+  border: 1px solid #dddddd;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 15px;
+}
+
+.edu-item {
+  margin-bottom: 20px;
+}
+
+.edu-item h3 {
+  font-size: 18px;
+  color: #222222;
+}
+
+.edu-item .edu-sub {
+  color: #666666;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.project-card {
+  border: 1px solid #dddddd;
+  border-radius: 6px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.project-card h3 {
+  font-size: 19px;
+  margin-bottom: 8px;
+  color: #222222;
+}
+
+.project-card p {
+  color: #555555;
+  margin-bottom: 10px;
+}
+
+.project-card .tech {
+  font-size: 13px;
+  color: #2f5faa;
+  margin-bottom: 10px;
+}
+
+.contact-info {
+  list-style: none;
+}
+
+.contact-info li {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.contact-info li span {
+  font-weight: bold;
+  display: inline-block;
+  width: 90px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px 0;
+  color: #888888;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero h1 {
+    font-size: 26px;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo">Aseem Srivastava</div>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>Hi, I'm Aseem Srivastava</h1>
+    <p><p>An incoming B.Tech Computer Science student at Manipal University Jaipur, passionate about Artificial Intelligence, Data Science, FinTech, and Entrepreneurship.</p></p>
+    <a href="#contact" class="btn">Contact Me</a>
+    <a href="#projects" class="btn-outline">View My Work</a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <h2>About Me</h2>
+    <div class="about-text">
+      <p><p>Hello! I'm Aseem Srivastava, and I'll be joining Manipal University Jaipur as a B.Tech Computer Science student. I am currently learning web development and strengthening my programming fundamentals before beginning college.</p></p>
+      <p><p>I'm particularly interested in Artificial Intelligence, Machine Learning, Data Science, FinTech, App Development, and Entrepreneurship. My long-term goal is to build impactful technology products and startups.</p></p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="container">
+    <h2>Skills</h2>
+    <ul class="skills-list">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript (Basics)</li>
+      <li>Java (School)</li>
+      <li>Git+GitHub</li>
+      <li>Problem Solving</li>
+    </ul>
+  </div>
+</section>
+
+<section id="education">
+  <div class="container">
+    <h2>Education</h2>
+    <div class="edu-item">
+      <h3>B.Tech, Computer Science Engineering</h3>
+      <div class="edu-sub">Manipal University Jaipur (MUJ) &middot; Joining 27th July 2026</div>
+      <p><p>Looking forward to learning software development, artificial intelligence, data science, and building real-world projects.</p></p>
+    </div>
+    <div class="edu-item">
+      <h3>ISC Class 12 (PCM+CS)</h3>
+      <div class="edu-sub">St. Peter's School and College &middot; 2026</div>
+      <p>CGPA:8</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="container">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <h3>Basic HTML Projects</h3>
+      <p>A collection of raw HTML page blueprints—including survey forms, media players, shopping carts, and recipe guides—built without CSS. The project showcases core web architecture, focusing purely on document skeleton optimization, proper data structuring, and native browser functionality.</p>
+      <div class="tech">Built with: HTML</div>
+      <a href="https://github.com/aseem-sri/HTML">View Projects</a>
+    </div>
+    <div class="project-card">
+      <h3>Basic CSS Projects (Incoming)</h3>
+      <p>A collection of visually polished web interfaces focusing on presentation, design systems, and responsive layouts. This project transforms raw HTML skeletons into modern, user-friendly experiences using advanced CSS layout techniques, custom typography, animations, and responsive media queries.</p>
+      <div class="tech">Built with: HTML & CSS</div>
+      <a href="https://github.com/aseem-sri/CSS">View Projects</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <h2>Contact</h2>
+    <ul class="contact-info">
+      <li><span>Email:</span> <a href="mailto:aseemsri@outlook.com">aseemsri@outlook.com</a></li>
+      <li><span>Phone:</span>8115372428</li>
+      <li><span>GitHub:</span> <a href="https://github.com/aseem-sri">https://github.com/aseem-sri</a></li>
+      <li><span>LinkedIn:</span> <a href="www.linkedin.com/in/aseem-sri">linkedin.com/in/aseem-sri</a></li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>&copy;  2026 Aseem Srivastava. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
